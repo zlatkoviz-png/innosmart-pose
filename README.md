@@ -27,7 +27,10 @@ English notes are at the end.*
 1. Изтеглете `innoSMART_POSE_v1.0.zip` от Releases и го разархивирайте в една папка.
 2. Отпечатайте плочката от `innosmart_pose_print.3mf`. На всяка част се задава филамент според името: white, black,
    red, yellow, blue. Слой 0,2 мм, без подпори, мащаб 100%. Щифтът се забожда в гнездото в задния ляв ъгъл.
-3. Свържете уеб камера и пуснете `start_pose.bat`. Изход: `q`, `Esc` или бутонът X на прозореца.
+   Отпечатайте и калибровъчната плочка от `calib_board_print.3mf`.
+3. Свържете уеб камера и първо я калибрирайте с `calibrate.bat` (вижте „Калибриране“ по-долу). Файлът `calib.npz`
+   се записва в същата папка.
+4. Пуснете `start_pose.bat`. Той сам зарежда `calib.npz`. Изход: `q`, `Esc` или бутонът X на прозореца.
 
 Нужни са компютър с Windows и уеб камера. Програмите работят с 1920 × 1080. Ако камерата не я поддържа:
 `start_pose.bat --width 1280 --height 720`. Друга камера: `start_pose.bat --camera 1`.
@@ -61,7 +64,8 @@ Z е напред от камерата. Те не са по посоките н
 `innoSMART_POSE_v1.0.zip` with everything plus the two Windows programs.
 
 **Run:** unzip into one folder, print the tile (one filament per part as named: white, black, red, yellow, blue;
-0.2 mm layers, no supports, 100% scale), connect a webcam and start `start_pose.bat`. Quit with `q`, `Esc` or the
+0.2 mm layers, no supports, 100% scale) and the calibration board, connect a webcam, first calibrate it with
+`calibrate.bat` (see Calibrate below), then start `start_pose.bat`, which loads `calib.npz` by itself. Quit with `q`, `Esc` or the
 window's X. Options: `--camera 1`, `--width 1280 --height 720`. The programs are not signed, so SmartScreen or an
 antivirus may warn; check the file against `SHA256SUMS` in the release.
 
