@@ -1,0 +1,6 @@
+# made by the programs / при работа
+calib.npz
+*_axes.jpg
+# the programs go to Releases, not into git
+*.exe
+dist/

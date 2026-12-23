@@ -1,0 +1,41 @@
+Third-party software inside innoSMART_POSE.exe and calibrate.exe
+
+Our own part (the two programs, the 3D print files and the description) is under
+the MIT license (LICENSE). The license texts below are in the LICENSES folder.
+
+Each program is a Windows executable that carries a Python runtime and the
+libraries listed here. The library binaries are unmodified copies from the
+packages named below.
+
+* Python 3.14.6 (Python Software Foundation), Windows build from python.org,
+  with the libraries that build includes (bzip2, libffi, OpenSSL and others)
+  https://www.python.org
+  LICENSES/python-3.14.6-LICENSE.txt
+
+* OpenCV 5.1.0 with the contrib modules, from opencv-contrib-python 5.1.0.95
+  https://opencv.org
+  https://github.com/opencv/opencv-python
+  OpenCV is under the Apache License 2.0. The package also carries FFmpeg and
+  other libraries; all of them, with their license texts, are listed in
+  LICENSES/opencv-contrib-python-5.1.0.95-LICENSE-3RD-PARTY.txt
+  The packaging itself: LICENSES/opencv-contrib-python-5.1.0.95-LICENSE.txt
+
+* FFmpeg, inside cv2/opencv_videoio_ffmpeg510_64.dll (GNU LGPL 2.1 or later)
+  The library is used unmodified. Its source code and build scripts are at
+  https://github.com/opencv/opencv_3rdparty/tree/ffmpeg/5.x_20261026_src
+  https://ffmpeg.org
+  License text: in LICENSES/opencv-contrib-python-5.1.0.95-LICENSE-3RD-PARTY.txt
+
+* NumPy 2.5.5, with OpenBLAS, LAPACK and the GCC runtime library it includes
+  https://numpy.org
+  LICENSES/numpy-2.5.5/
+
+* PyInstaller bootloader (GNU GPL 2.0 or later with the bootloader exception,
+  which allows distributing programs built with it without restriction)
+  https://pyinstaller.org
+  LICENSES/pyinstaller-COPYING.txt
+
+* Microsoft Visual C++ runtime and Universal C Runtime (VCRUNTIME140.dll,
+  VCRUNTIME140_1.dll, msvcp140, ucrtbase.dll, api-ms-win-*.dll)
+  Microsoft Distributable Code; see "Additional Conditions for this Windows
+  binary build" in LICENSES/python-3.14.6-LICENSE.txt
