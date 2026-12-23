@@ -8,9 +8,12 @@ libraries listed here. The library binaries are unmodified copies from the
 packages named below.
 
 * Python 3.14.6 (Python Software Foundation), Windows build from python.org,
-  with the libraries that build includes (bzip2, libffi, OpenSSL and others)
+  with the libraries that build includes (OpenSSL, libffi, bzip2, xz, zlib,
+  Zstandard, expat, mpdecimal and others)
   https://www.python.org
-  LICENSES/python-3.14.6-LICENSE.txt
+  LICENSES/python-3.14.6-LICENSE.txt (the license of the Windows build)
+  LICENSES/python-3.14.6-incorporated-software.rst (the software incorporated
+  in Python, from the CPython 3.14.6 source, Doc/license.rst)
 
 * OpenCV 5.1.0 with the contrib modules, from opencv-contrib-python 5.1.0.95
   https://opencv.org
